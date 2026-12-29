@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "304878768962",
+    "project_id": "miniproject4-chat-app",
+    "storage_bucket": "miniproject4-chat-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304878768962:android:915af0d7a4de961951aedb",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7D-kGTasLSXsY0-JPXENPxv3LpCOpvh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
