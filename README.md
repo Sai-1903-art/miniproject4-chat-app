@@ -153,12 +153,14 @@ lib/
 
 ## Screenshots
 
-| Login Screen | Register Screen | Chat Dashboard |
-| :---: | :---: | :---: |
-| ![Login Screen Placeholder](docs/screenshots/login_placeholder.png) | ![Register Screen Placeholder](docs/screenshots/register_placeholder.png) | ![Chat Dashboard Placeholder](docs/screenshots/dashboard_placeholder.png) |
+| Login | Register |
+| :---: | :---: |
+| ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
 
-| Real-Time Chat Screen | Profile Screen | Dark Mode |
-| :---: | :---: | :---: |
-| ![Chat Screen Placeholder](docs/screenshots/chat_placeholder.png) | ![Profile Screen Placeholder](docs/screenshots/profile_placeholder.png) | ![Dark Mode Placeholder](docs/screenshots/dark_mode_placeholder.png) |
+| Messages Dashboard | 1-on-1 Chat |
+| :---: | :---: |
+| ![Messages](screenshots/messages.png) | ![Chat](screenshots/chat.png) |
 
-> *Replace the placeholder image paths above with captured screenshots in `docs/screenshots/`.*
+| Profile (Dark Mode) |
+| :---: |
+| ![Profile](screenshots/profile.png) |
